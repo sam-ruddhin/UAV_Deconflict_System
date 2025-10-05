@@ -1,0 +1,149 @@
+{
+  "timestamp": "2025-10-04T23:01:51.179429",
+  "primary_mission": {
+    "drone_id": "PRIMARY-001",
+    "waypoints": 5,
+    "time_window": {
+      "start": 0,
+      "end": 100
+    },
+    "total_distance": 451.6557770384474
+  },
+  "status": "CONFLICT",
+  "total_conflicts": 27,
+  "safety_buffer": 50.0,
+  "registered_drones": 2,
+  "conflicts": [
+    {
+      "time": 58.5,
+      "primary_drone": "PRIMARY-001",
+      "conflicting_drone": "DRONE-002",
+      "location": {
+        "x": 308.21276457055876,
+        "y": 120.89361771472063,
+        "z": 105.82127645705587
+      },
+      "distance": 49.32265440808448,
+      "safety_buffer": 50.0,
+      "severity": "WARNING"
+    },
+    {
+      "time": 59.0,
+      "primary_drone": "PRIMARY-001",
+      "conflicting_drone": "DRONE-002",
+      "location": {
+        "x": 310.4399415864956,
+        "y": 119.78002920675219,
+        "z": 106.04399415864957
+      },
+      "distance": 46.13309887445514,
+      "safety_buffer": 50.0,
+      "severity": "WARNING"
+    },
+    {
+      "time": 59.5,
+      "primary_drone": "PRIMARY-001",
+      "conflicting_drone": "DRONE-002",
+      "location": {
+        "x": 312.6671186024325,
+        "y": 118.66644069878376,
+        "z": 106.26671186024325
+      },
+      "distance": 42.98652717487795,
+      "safety_buffer": 50.0,
+      "severity": "WARNING"
+    },
+    {
+      "time": 60.0,
+      "primary_drone": "PRIMARY-001",
+      "conflicting_drone": "DRONE-002",
+      "location": {
+        "x": 314.89429561836937,
+        "y": 117.55285219081532,
+        "z": 106.48942956183694
+      },
+      "distance": 39.89311166414747,
+      "safety_buffer": 50.0,
+      "severity": "WARNING"
+    },
+    {
+      "time": 60.5,
+      "primary_drone": "PRIMARY-001",
+      "conflicting_drone": "DRONE-002",
+      "location": {
+        "x": 317.1214726343062,
+        "y": 116.43926368284689,
+        "z": 106.71214726343062
+      },
+      "distance": 36.85122531842982,
+      "safety_buffer": 50.0,
+      "severity": "WARNING"
+    },
+    {
+      "time": 61.0,
+      "primary_drone": "PRIMARY-001",
+      "conflicting_drone": "DRONE-002",
+      "location": {
+        "x": 319.3486496502431,
+        "y": 115.32567517487846,
+        "z": 106.9348649650243
+      },
+      "distance": 33.87854820683123,
+      "safety_buffer": 50.0,
+      "severity": "WARNING"
+    },
+    {
+      "time": 61.5,
+      "primary_drone": "PRIMARY-001",
+      "conflicting_drone": "DRONE-002",
+      "location": {
+        "x": 321.57582666618,
+        "y": 114.21208666691001,
+        "z": 107.157582666618
+      },
+      "distance": 31.011537925643406,
+      "safety_buffer": 50.0,
+      "severity": "WARNING"
+    },
+    {
+      "time": 62.0,
+      "primary_drone": "PRIMARY-001",
+      "conflicting_drone": "DRONE-002",
+      "location": {
+        "x": 323.8030036821168,
+        "y": 113.0984981589416,
+        "z": 107.38030036821168
+      },
+      "distance": 28.282347413232603,
+      "safety_buffer": 50.0,
+      "severity": "WARNING"
+    },
+    {
+      "time": 62.5,
+      "primary_drone": "PRIMARY-001",
+      "conflicting_drone": "DRONE-002",
+      "location": {
+        "x": 326.0301806980537,
+        "y": 111.98490965097315,
+        "z": 107.60301806980537
+      },
+      "distance": 25.734861582492954,
+      "safety_buffer": 50.0,
+      "severity": "WARNING"
+    },
+    {
+      "time": 63.0,
+      "primary_drone": "PRIMARY-001",
+      "conflicting_drone": "DRONE-002",
+      "location": {
+        "x": 328.2573577139906,
+        "y": 110.8713211430047,
+        "z": 107.82573577139905
+      },
+      "distance": 23.428428477289856,
+      "safety_buffer": 50.0,
+      "severity": "CRITICAL"
+    }
+  ],
+  "additional_conflicts": 17
+}

@@ -1,0 +1,17 @@
+{
+  "timestamp": "2025-10-04T23:01:53.214520",
+  "primary_mission": {
+    "drone_id": "PRIMARY-002",
+    "waypoints": 5,
+    "time_window": {
+      "start": 0,
+      "end": 100
+    },
+    "total_distance": 451.6557770384474
+  },
+  "status": "CLEAR",
+  "total_conflicts": 0,
+  "safety_buffer": 50.0,
+  "registered_drones": 2,
+  "conflicts": []
+}
